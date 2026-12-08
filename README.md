@@ -26,6 +26,12 @@ are not among them: add `YOUTUBE_DIR` to a backup yourself.
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Pinchflat YouTube media manager for downloading channels and playlists.
+
+## Services
+
+- [Pinchflat-NGX](https://github.com/TheBadFella/Pinchflat-NGX) (`pinchflat.service`): Self-hosted YouTube media manager that downloads channels and playlists.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -55,7 +61,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `pinchflat.service` is active.
 - Port 8945 answers at `/healthcheck`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
