@@ -1,9 +1,18 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "pinchflat",
+  "description": "Pinchflat YouTube media manager for downloading channels and playlists.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "pinchflat.service", "package": "config.services.pinchflat.package" }],
+  "services": [
+    {
+      "unit": "pinchflat.service",
+      "label": "Pinchflat-NGX",
+      "description": "Self-hosted YouTube media manager that downloads channels and playlists.",
+      "upstream": "https://github.com/TheBadFella/Pinchflat-NGX",
+      "package": "config.services.pinchflat.package"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "pinchflat", "port": 8945 }]
   },
